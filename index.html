@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaniz Tech Ltd — Custom software, consultancy and digital transformation</title>
+<meta name="description" content="Shaniz Tech Ltd is a UK software practice building custom software, advising on technology procurement, and delivering digital transformation for organisations in any sector.">
+<link rel="canonical" href="https://shaniztech.co.uk/">
+
+<!-- Social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shaniztech.co.uk/">
+<meta property="og:title" content="Shaniz Tech Ltd">
+<meta property="og:description" content="Custom software, technology consultancy and digital transformation. UK registered, senior-led, no offshore layer.">
+<meta property="og:image" content="https://shaniztech.co.uk/assets/social-card-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --ink:#0E1B2A;
+  --slate:#5A686E;
+  --paper:#EEF1F0;
+  --paper-2:#E4E9E7;
+  --teal:#136E7E;
+  --teal-lift:#0E5563;
+  --line:rgba(14,20,24,.16);
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --pad:clamp(1.25rem,5vw,4.5rem);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:1.0625rem;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.025em;line-height:1.05;margin:0}
+p{margin:0 0 1rem}
+a{color:inherit}
+.eyebrow{
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--slate);margin:0 0 1.25rem;
+}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:2px}
+
+/* ---------- header ---------- */
+.masthead{
+  position:sticky;top:0;z-index:40;background:rgba(238,241,240,.9);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.masthead .bar{display:flex;align-items:center;gap:1rem;
+  max-width:var(--max);margin:0 auto;padding:.85rem var(--pad)}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;flex:0 0 auto}
+.brand svg{width:32px;height:32px;display:block}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.12rem;letter-spacing:-.03em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:1.65rem}
+.nav a{font-family:var(--mono);font-size:.76rem;letter-spacing:.09em;
+  text-transform:uppercase;text-decoration:none;color:var(--slate)}
+.nav a:hover{color:var(--ink)}
+.btn{
+  display:inline-block;font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;
+  text-transform:uppercase;text-decoration:none;background:var(--ink);color:var(--paper);
+  padding:.72rem 1.15rem;border-radius:2px;transition:background .18s ease;
+}
+.btn:hover{background:var(--teal-lift)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+@media(max-width:820px){.nav a.navlink{display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(3.5rem,9vw,7rem) 0 clamp(2.5rem,6vw,4rem)}
+.hero h1{font-size:clamp(2.5rem,6.6vw,4.9rem);max-width:16ch}
+.hero .lede{font-size:clamp(1.1rem,1.9vw,1.32rem);max-width:56ch;margin-top:1.6rem;color:#263136}
+.hero .acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.2rem}
+
+/* signature: drawing title block */
+.titleblock{
+  margin-top:clamp(3rem,7vw,4.75rem);border:1.5px solid var(--ink);
+  background:var(--paper-2);display:grid;grid-template-columns:repeat(4,1fr);
+}
+.titleblock .cell{padding:1rem 1.15rem;border-right:1px solid var(--line)}
+.titleblock .cell:last-child{border-right:0}
+.titleblock .k{font-family:var(--mono);font-size:.63rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--slate);display:block;margin-bottom:.4rem}
+.titleblock .v{font-family:var(--display);font-weight:600;font-size:.98rem;line-height:1.3;letter-spacing:-.01em}
+.titleblock .v.live::before{
+  content:"";display:inline-block;width:7px;height:7px;border-radius:50%;
+  background:var(--teal);margin-right:.45rem;vertical-align:middle;
+}
+@media(max-width:760px){
+  .titleblock{grid-template-columns:repeat(2,1fr)}
+  .titleblock .cell{border-bottom:1px solid var(--line)}
+  .titleblock .cell:nth-child(2n){border-right:0}
+  .titleblock .cell:nth-last-child(-n+2){border-bottom:0}
+}
+
+/* ---------- generic section ---------- */
+.band{padding:clamp(3.5rem,8vw,6rem) 0;border-top:1px solid var(--line)}
+.band.dark{background:var(--ink);color:var(--paper);border-top:0}
+.band.dark .eyebrow{color:#8FA0A5}
+.band h2{font-size:clamp(1.85rem,3.6vw,2.7rem);max-width:20ch}
+.band .intro{max-width:58ch;margin-top:1.1rem;color:#263136}
+.band.dark .intro{color:#B7C3C6}
+
+/* ---------- services ---------- */
+.services{display:grid;gap:1px;background:var(--line);margin-top:clamp(2.25rem,5vw,3.25rem);
+  border:1px solid var(--line);grid-template-columns:repeat(2,1fr)}
+.svc{background:var(--paper);padding:clamp(1.5rem,3vw,2.1rem)}
+.svc h3{font-size:1.28rem;margin-bottom:.7rem}
+.svc p{margin:0;font-size:1rem;color:#2C383D}
+.svc .tag{font-family:var(--mono);font-size:.63rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--teal);display:block;margin-bottom:.85rem}
+@media(max-width:760px){.services{grid-template-columns:1fr}}
+
+/* ---------- method (a real sequence, so numbered) ---------- */
+.steps{margin-top:clamp(2.25rem,5vw,3.25rem);display:grid;gap:0}
+.step{display:grid;grid-template-columns:5.5rem 1fr;gap:1.5rem;
+  padding:1.6rem 0;border-top:1px solid rgba(238,241,240,.18)}
+.step:first-child{border-top:0}
+.step .no{font-family:var(--mono);font-size:.85rem;color:var(--teal);
+  letter-spacing:.1em;padding-top:.3rem}
+.step h3{font-size:1.35rem;margin-bottom:.5rem}
+.step p{margin:0;color:#B7C3C6;max-width:60ch}
+@media(max-width:620px){.step{grid-template-columns:1fr;gap:.4rem}}
+
+/* ---------- people ---------- */
+.person{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:start;
+  margin-top:clamp(2rem,4vw,2.75rem);border:1.5px solid var(--ink);
+  background:var(--paper-2);padding:clamp(1.4rem,3vw,2rem);max-width:760px}
+.person .initials{width:76px;height:76px;border-radius:50%;background:var(--teal);
+  color:#fff;display:grid;place-items:center;font-family:var(--display);
+  font-weight:800;font-size:1.6rem;letter-spacing:-.02em}
+.person h3{font-size:1.32rem}
+.person .role{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--slate);margin:.45rem 0 .9rem}
+.person p{font-size:1rem;margin-bottom:.9rem}
+.inline-link{font-family:var(--mono);font-size:.76rem;letter-spacing:.06em;
+  color:var(--teal-lift);text-decoration:none;border-bottom:1.5px solid currentColor;
+  padding-bottom:1px}
+.inline-link:hover{color:var(--ink)}
+@media(max-width:520px){.person{grid-template-columns:1fr}}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,5vw,4rem);
+  margin-top:clamp(2rem,4vw,2.75rem);align-items:start}
+.deets{list-style:none;margin:0;padding:0}
+.deets li{padding:1.05rem 0;border-top:1px solid var(--line)}
+.deets li:first-child{border-top:0;padding-top:0}
+.deets .k{font-family:var(--mono);font-size:.65rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--slate);display:block;margin-bottom:.3rem}
+.deets .v{font-family:var(--display);font-weight:600;font-size:1.16rem;
+  letter-spacing:-.015em;text-decoration:none;word-break:break-word}
+.deets a.v:hover{color:var(--teal-lift)}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#93A2A7;padding:clamp(2.75rem,6vw,4rem) 0 2.5rem;
+  font-size:.92rem}
+footer .frow{display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;
+  align-items:flex-start}
+footer .statutory{font-family:var(--mono);font-size:.74rem;line-height:1.9;
+  letter-spacing:.02em;max-width:52ch}
+footer a{color:#CFDADD}
+footer .legal{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid rgba(238,241,240,.16);
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+
+/* ---------- motion ---------- */
+.rise{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rise.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rise{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="masthead">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Shaniz Tech home">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <path d="M150 50 H74 a26 26 0 0 0 0 52 h52 a26 26 0 0 1 0 52 H60" fill="none" stroke="#10314F" stroke-width="24" stroke-linecap="round"/>
+        <circle cx="150" cy="50" r="14" fill="#21B7A6"/>
+        <circle cx="60" cy="154" r="14" fill="#21B7A6"/>
+      </svg>
+      <b>Shaniz&nbsp;Tech</b>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="navlink" href="#services">What we do</a>
+      <a class="navlink" href="#method">How we work</a>
+      <a class="navlink" href="#practice">Practice</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero wrap">
+    <p class="eyebrow">Shaniz Tech Ltd &nbsp;·&nbsp; Registered in England &amp; Wales</p>
+    <h1>Software that outlasts the people who commissioned it.</h1>
+    <p class="lede">
+      We build custom software, advise organisations buying it, and modernise the
+      processes around it. Every engagement is scoped in writing, built in the open
+      and handed over with the source, the documentation and no dependency on us.
+    </p>
+    <div class="acts">
+      <a class="btn" href="#contact">Start a conversation</a>
+      <a class="btn ghost" href="#services">See what we do</a>
+    </div>
+
+    <!-- signature element: engineering title block -->
+    <div class="titleblock" role="group" aria-label="Company record">
+      <div class="cell">
+        <span class="k">Entity</span>
+        <span class="v">Shaniz Tech Ltd</span>
+      </div>
+      <div class="cell">
+        <span class="k">Company no.</span>
+        <span class="v">17390368</span>
+      </div>
+      <div class="cell">
+        <span class="k">Status</span>
+        <span class="v live">Taking on work</span>
+      </div>
+      <div class="cell">
+        <span class="k">Revision</span>
+        <span class="v" data-updated></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="band wrap rise" id="services">
+    <p class="eyebrow">What we do</p>
+    <h2>Four ways we get brought in.</h2>
+    <p class="intro">
+      We work across sectors rather than specialising in one. What stays constant is
+      the discipline: define the problem properly, price it honestly, deliver something
+      that works without us.
+    </p>
+
+    <div class="services">
+      <article class="svc">
+        <span class="tag">Build</span>
+        <h3>Custom software development</h3>
+        <p>Web applications, internal tools, dashboards and integrations, built around
+        how your organisation actually works rather than bent to fit a product licence.
+        You own the code and the data at the end of it.</p>
+      </article>
+      <article class="svc">
+        <span class="tag">Modernise</span>
+        <h3>Digital transformation</h3>
+        <p>We map how a process runs today — the spreadsheets, the re-keying, the
+        approvals sitting in inboxes — then replace the parts costing you the most
+        time. Incremental, measured, and reversible if it doesn't land.</p>
+      </article>
+      <article class="svc">
+        <span class="tag">Advise</span>
+        <h3>Technology consultancy</h3>
+        <p>Independent help for organisations buying software: writing the requirement,
+        setting the specification, running the evaluation and holding suppliers to the
+        contract. Useful when the spend is significant and the in-house capacity isn't.</p>
+      </article>
+      <article class="svc">
+        <span class="tag">Partner</span>
+        <h3>Product development</h3>
+        <p>We build and run our own products alongside client work, currently focused on
+        access to urgent care. If you have a concept and need a delivery partner rather
+        than an agency, that's a conversation we're open to.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ METHOD ============ -->
+  <section class="band dark rise" id="method">
+    <div class="wrap">
+      <p class="eyebrow">How we work</p>
+      <h2>Four stages, in this order, every time.</h2>
+      <p class="intro">
+        The sequence matters more than the tooling. Most software goes wrong at the
+        first stage and gets discovered at the last.
+      </p>
+
+      <div class="steps">
+        <div class="step">
+          <span class="no">01</span>
+          <div>
+            <h3>Scope</h3>
+            <p>A paid or free discovery session, depending on size, ending in a written
+            scope: what's being built, what isn't, what it costs and what "finished"
+            means. You can take that document to another supplier if you'd rather.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="no">02</span>
+          <div>
+            <h3>Build in the open</h3>
+            <p>Short cycles with something you can click at the end of each one. The
+            repository is shared from day one, so progress is visible rather than
+            reported.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="no">03</span>
+          <div>
+            <h3>Hand over properly</h3>
+            <p>Source code, deployment instructions, architecture notes and admin access
+            transfer to you. No hosting lock-in and no licence you have to keep paying
+            to read your own data.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="no">04</span>
+          <div>
+            <h3>Support, if you want it</h3>
+            <p>An optional maintenance arrangement, priced separately and cancellable.
+            Plenty of clients take the handover and run it themselves — that's a
+            success, not a lost account.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRACTICE ============ -->
+  <section class="band wrap rise" id="practice">
+    <p class="eyebrow">The practice</p>
+    <h2>Small, senior and UK based.</h2>
+    <p class="intro">
+      Shaniz Tech is a young company, and we'd rather say so than pretend otherwise.
+      What that buys you is direct access: the person who scopes your work is the person
+      accountable for delivering it, with no account manager in between and no offshore
+      layer you never speak to. We take on work we can do well and say no to the rest.
+    </p>
+
+    <div class="person">
+      <div class="initials" aria-hidden="true">SM</div>
+      <div>
+        <h3>Shoaib Marwadi</h3>
+        <p class="role">Cofounder &amp; Chief Operating Officer</p>
+        <p>Shoaib leads delivery, commercial and client relationships. He works in
+        infrastructure project management, managing capital schemes and NEC4
+        procurement for a UK local authority, and holds an MSc in Construction
+        Management alongside APM project qualifications. That background shapes how
+        Shaniz Tech runs engagements: written scope, controlled change, evidence at
+        every stage.</p>
+        <a class="inline-link" href="https://www.linkedin.com/in/shoaib-marwadi/"
+           target="_blank" rel="noopener">LinkedIn profile ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="band wrap rise" id="contact">
+    <p class="eyebrow">Contact</p>
+    <h2>Tell us what you're trying to fix.</h2>
+    <p class="intro">
+      A first conversation is free and there's no pitch attached. If we're not the right
+      fit we'll say so early, and point you somewhere better where we can.
+    </p>
+
+    <div class="contact-grid">
+      <ul class="deets">
+        <li>
+          <span class="k">Email</span>
+          <a class="v" href="mailto:Partners@shaniztech.co.uk">Partners@shaniztech.co.uk</a>
+        </li>
+        <li>
+          <span class="k">Telephone</span>
+          <a class="v" href="tel:+447867105477">+44 7867 105477</a>
+        </li>
+        <li>
+          <span class="k">Telephone (alt.)</span>
+          <a class="v" href="tel:+447424992911">+44 7424 992911</a>
+        </li>
+        <li>
+          <span class="k">LinkedIn</span>
+          <a class="v" href="https://www.linkedin.com/company/shaniz-tech-ltd/"
+             target="_blank" rel="noopener">Shaniz Tech Ltd ↗</a>
+        </li>
+      </ul>
+
+      <div>
+        <p style="font-size:1rem;color:#2C383D">
+          Email reaches both founders. We aim to reply within one working day.
+        </p>
+        <p style="font-size:1rem;color:#2C383D">
+          For procurement teams: we can provide our company registration details,
+          insurance certificates and standard terms on request, and we're happy to
+          complete supplier onboarding questionnaires.
+        </p>
+        <a class="btn" href="mailto:Partners@shaniztech.co.uk">Email us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <a class="brand" href="#top" style="gap:.65rem" aria-label="Shaniz Tech home">
+        <svg viewBox="0 0 200 200" width="34" height="34" aria-hidden="true">
+          <path d="M150 50 H74 a26 26 0 0 0 0 52 h52 a26 26 0 0 1 0 52 H60" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round"/>
+          <circle cx="150" cy="50" r="14" fill="#3ED0BE"/>
+          <circle cx="60" cy="154" r="14" fill="#3ED0BE"/>
+        </svg>
+        <b style="color:#fff;font-family:var(--display);font-weight:800;font-size:1.1rem;letter-spacing:-.03em">Shaniz&nbsp;Tech</b>
+      </a>
+
+      <p class="statutory">
+        Shaniz Tech Ltd<br>
+        Registered in England &amp; Wales, company no. 17390368<br>
+        Registered office: 8 Crescent Range, Manchester M14 5RW<br>
+        <a href="mailto:Partners@shaniztech.co.uk">Partners@shaniztech.co.uk</a> &nbsp;·&nbsp;
+        <a href="tel:+447867105477">+44 7867 105477</a><br>
+        <a href="https://www.linkedin.com/company/shaniz-tech-ltd/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </p>
+    </div>
+
+    <div class="legal">
+      <span>© <span data-year></span> Shaniz Tech Ltd. All rights reserved.</span>
+      <span>Last updated <span data-updated></span></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ------------------------------------------------------------------
+   SINGLE SOURCE OF TRUTH
+   Change the date below whenever you update the site. It writes to
+   the hero title block AND the footer, so the two can never disagree.
+------------------------------------------------------------------- */
+const LAST_UPDATED = "August 2026";
+
+document.querySelectorAll("[data-updated]").forEach(el => el.textContent = LAST_UPDATED);
+document.querySelectorAll("[data-year]").forEach(el => el.textContent = new Date().getFullYear());
+
+/* Gentle scroll reveal, disabled for reduced-motion users */
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll(".rise").forEach(el => io.observe(el));
+} else {
+  document.querySelectorAll(".rise").forEach(el => el.classList.add("in"));
+}
+</script>
+
+<!-- Structured data: helps Google show the company correctly and links the site to LinkedIn -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"Shaniz Tech Ltd",
+  "url":"https://shaniztech.co.uk/",
+  "logo":"https://shaniztech.co.uk/assets/icon-512.png",
+  "email":"Partners@shaniztech.co.uk",
+  "telephone":"+447867105477",
+  "description":"UK software practice delivering custom software development, technology consultancy and digital transformation.",
+  "address":{"@type":"PostalAddress","addressCountry":"GB"},
+  "sameAs":["https://www.linkedin.com/company/shaniz-tech-ltd/"],
+  "founder":{
+    "@type":"Person",
+    "name":"Shoaib Marwadi",
+    "jobTitle":"Chief Operating Officer",
+    "sameAs":"https://www.linkedin.com/in/shoaib-marwadi/"
+  }
+}
+</script>
+</body>
+</html>
